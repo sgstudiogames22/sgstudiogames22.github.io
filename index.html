@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cricket Arena</title>
+<meta name="claude:search" content="Official-style website for Cricket Arena, a free 3D cricket game for Android by SG Studio Games. Night-stadium poster look in deep blue and orange with real gameplay screenshots, game modes, batting and bowling features, a career story section and a Google Play download button. A game landing page or app microsite.">
+<link rel="icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira:ital,wght@0,600;0,800;1,800;1,900&family=Inter:wght@400;600&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#060c2a;--bg2:#0b1650;--ink:#f3f5ff;--mute:#aab3dc;--or:#ff8a1f;--or2:#ffb347;--grass:#2f9e3c}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Saira,Impact,sans-serif;font-style:italic;font-weight:900;line-height:1.05;margin:0}
+h2{font-size:clamp(32px,5vw,52px)}
+a{color:inherit}
+img{max-width:100%;display:block}
+.band{padding-block:clamp(48px,7vw,96px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 26px;border-radius:14px;background:linear-gradient(#ffa040,#ff7a0c);color:#1a0a00;font:800 18px Saira,sans-serif;text-decoration:none;box-shadow:0 10px 30px #ff8a1f55}
+.btn:focus-visible,a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.lead{color:var(--mute);font-size:17px;max-width:60ch}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:9;background:#060c2aee;backdrop-filter:blur(8px);border-bottom:1px solid #ffffff14}
+nav .wrap{display:flex;align-items:center;gap:20px;height:64px;padding-inline:max(5vw,16px)}
+nav .logo{display:flex;align-items:center;gap:10px;font:900 italic 20px Saira,sans-serif;text-decoration:none}
+nav .logo img{width:38px;height:38px;border-radius:10px}
+nav .links{margin-left:auto;display:flex;gap:22px;font-weight:600;font-size:15px}
+nav .links a{text-decoration:none;color:var(--mute)}
+nav .links a:hover{color:#fff}
+@media(max-width:700px){nav .links a:not(.get){display:none}}
+nav .get{color:var(--or)!important}
+</style>
+<nav><div class="wrap">
+<a class="logo" href="#top"><img src="icon.png" alt="">Cricket Arena</a>
+<div class="links"><a href="#modes">Modes</a><a href="#play">Gameplay</a><a href="#career">Career</a><a href="#shots">Screenshots</a><a class="get" href="#download">Download</a></div>
+</div></nav>
+
+<style>
+.hero{position:relative;overflow:hidden;background:radial-gradient(ellipse 70% 60% at 70% 30%,#1d3aa8 0%,#0b1650 45%,var(--bg) 80%)}
+.hero::before,.hero::after{content:"";position:absolute;top:-10%;width:38vw;height:120%;background:linear-gradient(#fff3d655,#fff3d600 70%);clip-path:polygon(45% 0,55% 0,100% 100%,0 100%);pointer-events:none}
+.hero::before{left:-6vw;transform:rotate(-18deg)}
+.hero::after{right:-6vw;transform:rotate(18deg)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(52px,9vw,104px);text-shadow:0 6px 0 #00000055}
+.hero h1 span{display:block;color:var(--or)}
+.hero p{font-size:clamp(17px,1.6vw,20px);color:#d7ddff;margin:18px 0 28px;max-width:34ch}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.tags b{font-weight:600;font-size:14px;padding:6px 12px;border-radius:99px;background:#ffffff12;border:1px solid #ffffff22}
+.phone{position:relative;border-radius:28px;padding:12px;background:linear-gradient(145deg,#2a2f45,#0c0f1c);box-shadow:0 40px 80px #000a,0 0 0 2px #ffffff18 inset;transform:rotate(-3deg)}
+.phone img{border-radius:18px;aspect-ratio:16/7.4;object-fit:cover;width:100%}
+.phone::after{content:"";position:absolute;inset:auto 10% -38px;height:40px;background:radial-gradient(#ff8a1f66,transparent 70%);filter:blur(10px)}
+.ball{position:absolute;right:-14px;top:-30px;width:86px;height:86px;border-radius:50%;background:radial-gradient(circle at 32% 30%,#ff9a8a,#d41a22 38%,#7a0610 80%);box-shadow:0 12px 30px #0008}
+.ball::after{content:"";position:absolute;inset:8px 34px;border-left:3px dashed #ffe8c8;border-right:3px dashed #ffe8c8;border-radius:50%}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.phone{transform:none}}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:clamp(32px,5vw,56px)}
+.stats div{padding:16px;border-radius:14px;background:#ffffff0c;border:1px solid #ffffff16}
+.stats b{display:block;font:900 italic clamp(26px,3vw,36px) Saira,sans-serif;color:var(--or2)}
+.stats span{color:var(--mute);font-size:14px}
+@media(max-width:620px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<header class="hero band" id="top"><div class="wrap">
+<div>
+<h1>Cricket<span>Arena</span></h1>
+<p>A free 3D cricket game for your phone. Walk out under the floodlights, time your shots and bowl your way to the trophy.</p>
+<a class="btn" href="https://play.google.com/store/apps/details?id=com.gowthamtsg.cricketarena3d">
+<svg width="22" height="24" viewBox="0 0 22 24" aria-hidden="true"><path d="M1 1l12 11L1 23z" fill="#1a0a00"/><path d="M1 1l16 9-4 2z" fill="#3a1800"/><path d="M1 23l16-9-4-2z" fill="#3a1800"/><path d="M17 10l4 2-4 2-4-2z" fill="#1a0a00"/></svg>
+Get it on Google Play</a>
+<div class="tags"><b>Free to play</b><b>Android</b><b>Offline matches</b></div>
+</div>
+<div class="phone"><span class="ball" aria-hidden="true"></span><img src="g2.jpg" alt="Batting view in Cricket Arena: batter at the crease under stadium lights, shot buttons on screen"></div>
+</div>
+<div class="wrap stats">
+<div><b>3D</b><span>Floodlit stadium</span></div>
+<div><b>T20</b><span>Quick matches</span></div>
+<div><b>5+</b><span>Game modes</span></div>
+<div><b>Day &amp; night</b><span>Match conditions</span></div>
+</div>
+</header>
+
+<style>
+#modes{background:linear-gradient(var(--bg),var(--bg2))}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:32px}
+.modes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:16px}
+.mode{position:relative;padding:22px;border-radius:18px;background:linear-gradient(160deg,#16257a,#0a1240);border:1px solid #ffffff1a;overflow:hidden}
+.mode h3{font-size:26px;margin:6px 0 8px}
+.mode p{margin:0;color:var(--mute);font-size:15px}
+.mode svg{width:44px;height:44px}
+.mode::after{content:"";position:absolute;right:-30px;bottom:-30px;width:110px;height:110px;border-radius:50%;background:#ff8a1f18}
+</style>
+<section class="band" id="modes"><div class="wrap">
+<div class="head"><h2>Play your way</h2><p class="lead">Short on time or ready for a long innings, there is a mode for it.</p></div>
+<div class="modes" id="modeList"></div>
+</div></section>
+
+<style>
+#play{background:var(--bg2)}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.split+.split{margin-top:clamp(48px,6vw,80px)}
+.split img{border-radius:18px;box-shadow:0 30px 60px #0009;border:2px solid #ffffff1a}
+.split h2{margin-bottom:14px}
+.split ul{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:10px}
+.split li{display:flex;gap:12px;align-items:flex-start}
+.split li::before{content:"";flex:none;width:12px;height:12px;margin-top:7px;border-radius:50%;background:var(--or);box-shadow:0 0 0 4px #ff8a1f33}
+.rev img{order:2}
+@media(max-width:820px){.split{grid-template-columns:minmax(0,1fr)}.rev img{order:0}}
+</style>
+<section class="band" id="play"><div class="wrap">
+<div class="split">
+<img src="g2.jpg" alt="Batting screen with shot direction wheel and loft and ground buttons" loading="lazy">
+<div><h2>Swipe, time it, smash it</h2>
+<p class="lead">Batting is all about timing. Hit early, perfect or late and watch the ball fly.</p>
+<ul><li>Pick the shot direction on the wheel</li><li>Play along the ground or loft it over the field</li><li>Run between the wickets and chase the target</li></ul></div>
+</div>
+<div class="split rev">
+<img src="g3.jpg" alt="Bowling screen with delivery choices like yorker, bouncer and slower ball" loading="lazy">
+<div><h2>Bowl your way</h2>
+<p class="lead">Choose every delivery and plan an over to take wickets.</p>
+<ul><li>Swing, yorker, bouncer, slower ball and more</li><li>Live scoreboard, field map and over tracker</li><li>Adjust the AI difficulty to match your skill</li></ul></div>
+</div>
+</div></section>
+
+<style>
+#career{background:radial-gradient(ellipse at 20% 0%,#24317a,var(--bg) 70%)}
+.career{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(24px,4vw,56px);align-items:center}
+.career img{border-radius:18px;border:4px solid #fff3d6;box-shadow:0 30px 60px #0009;transform:rotate(1.5deg)}
+.new{display:inline-block;margin-bottom:14px;padding:4px 12px;border-radius:99px;background:var(--or);color:#1a0a00;font-weight:600;font-size:14px}
+.steps{display:grid;gap:0;margin-top:24px}
+.steps div{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:center;padding:12px 0;border-top:1px solid #ffffff1a}
+.steps i{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:#ffffff12;font:900 normal 18px Saira,sans-serif;color:var(--or2)}
+@media(max-width:820px){.career{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="career"><div class="wrap career">
+<div>
+<span class="new">Coming in the next update</span>
+<h2>Your career, your story</h2>
+<p class="lead">Start in the street lanes and fight your way to the big stage. Comic-style chapters tell your story between matches, and your choices on the field decide how it ends.</p>
+<div class="steps" id="steps"></div>
+</div>
+<img src="g4.jpg" alt="Comic-style career story panel showing the player at home and on the field" loading="lazy">
+</div></section>
+
+<style>
+#shots{background:var(--bg)}
+.track{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:thin}
+.track figure{flex:0 0 min(86%,640px);margin:0;scroll-snap-align:start}
+.track img{border-radius:16px;border:2px solid #ffffff1a;aspect-ratio:16/9;object-fit:cover;width:100%}
+.track figcaption{margin-top:8px;color:var(--mute);font-size:15px}
+.arrows{display:flex;gap:10px}
+.arrows button{width:48px;height:48px;border-radius:50%;border:1px solid #ffffff33;background:#ffffff10;color:#fff;font-size:22px;cursor:pointer}
+.arrows button:hover{background:var(--or);color:#1a0a00}
+.arrows button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+</style>
+<section class="band" id="shots"><div class="wrap">
+<div class="head"><h2>Screenshots</h2><div class="arrows"><button id="prev" aria-label="Previous screenshot">‹</button><button id="next" aria-label="Next screenshot">›</button></div></div>
+<div class="track" id="track" tabindex="0" aria-label="Screenshots"></div>
+</div></section>
+
+<style>
+#download{position:relative;overflow:hidden;background:linear-gradient(180deg,var(--bg),#0d3a1c 60%,#1d6b2c);text-align:center}
+#download::before{content:"";position:absolute;left:50%;bottom:-1px;width:min(260px,40vw);height:70%;transform:translateX(-50%) perspective(400px) rotateX(55deg);transform-origin:bottom;background:linear-gradient(#e9d79a,#c9b46a);opacity:.55}
+#download .wrap{position:relative}
+#download img{width:120px;height:120px;border-radius:28px;margin:0 auto 20px;box-shadow:0 20px 50px #000a}
+#download p{margin:14px auto 28px;color:#e2f3e5;max-width:44ch}
+</style>
+<section class="band" id="download"><div class="wrap">
+<img src="icon.png" alt="Cricket Arena app icon">
+<h2>Walk out to the crease</h2>
+<p>Download Cricket Arena free on Google Play. Contains ads.</p>
+<a class="btn" href="https://play.google.com/store/apps/details?id=com.gowthamtsg.cricketarena3d">Get it on Google Play</a>
+</div></section>
+
+<style>
+footer{background:#040818;color:var(--mute);font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between;align-items:center}
+footer b{color:#fff}
+</style>
+<footer class="band" style="padding-block:32px"><div class="wrap">
+<div><b>SG Studio Games</b> · Cricket Arena © 2026</div>
+<div>Contact: <a href="mailto:sgstudiogames22@gmail.com">sgstudiogames22@gmail.com</a></div>
+</div></footer>
+
+<script>
+{
+const ic={
+bat:'<svg viewBox="0 0 48 48"><rect x="20" y="4" width="8" height="14" rx="3" fill="#ffb347"/><path d="M17 18h14l-2 26H19z" fill="#ff8a1f"/></svg>',
+cup:'<svg viewBox="0 0 48 48"><path d="M14 6h20v10a10 10 0 01-20 0z" fill="#ffb347"/><path d="M14 9H7a7 7 0 007 9M34 9h7a7 7 0 01-7 9" stroke="#ffb347" stroke-width="3" fill="none"/><rect x="21" y="26" width="6" height="8" fill="#ff8a1f"/><rect x="14" y="34" width="20" height="6" rx="2" fill="#ff8a1f"/></svg>',
+cal:'<svg viewBox="0 0 48 48"><rect x="6" y="10" width="36" height="32" rx="5" fill="#ff8a1f"/><rect x="6" y="10" width="36" height="9" rx="4" fill="#ffb347"/><circle cx="17" cy="30" r="3" fill="#1a0a00"/><circle cx="31" cy="30" r="3" fill="#1a0a00"/></svg>',
+star:'<svg viewBox="0 0 48 48"><path d="M24 4l6 13 14 2-10 10 2 14-12-7-12 7 2-14L4 19l14-2z" fill="#ffb347"/></svg>',
+ball:'<svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="18" fill="#d41a22"/><path d="M16 9c6 9 6 21 0 30M32 9c-6 9-6 21 0 30" stroke="#ffe8c8" stroke-width="2" stroke-dasharray="3 3" fill="none"/></svg>'};
+const modes=[
+['bat','Quick match','Pick two teams, set the overs and difficulty, and play a T20 right away.'],
+['cup','Tournament','Create a cup, play through the rounds and lift the trophy.'],
+['ball','Test match','Two innings each over five days for the long-format fans.'],
+['star','Career','Build your own player, earn coins and XP and level up.'],
+['cal','Daily challenges','New goals and rewards every day.']];
+document.getElementById('modeList').innerHTML=modes.map(m=>`<div class="mode">${ic[m[0]]}<h3>${m[1]}</h3><p>${m[2]}</p></div>`).join('');
+const steps=[['1','Street lanes','Prove yourself in local games'],['2','Club cricket','Earn a place in the club side'],['3','The big stage','Play the matches that matter'],['5','Different endings','Your results decide the final chapter']];
+document.getElementById('steps').innerHTML=steps.map(s=>`<div><i>${s[0]}</i><span><b>${s[1]}</b><br><span style="color:var(--mute)">${s[2]}</span></span></div>`).join('');
+const shots=[['g6.jpg','Floodlit stadium title screen'],['g1.jpg','Home screen with all modes'],['g2.jpg','Batting with the shot wheel'],['g3.jpg','Choose your delivery'],['g5.jpg','Pick teams for a quick match'],['g4.jpg','Comic-style career story']];
+const tr=document.getElementById('track');
+tr.innerHTML=shots.map(s=>`<figure><img src="${s[0]}" alt="${s[1]}" loading="lazy"><figcaption>${s[1]}</figcaption></figure>`).join('');
+const go=d=>{const w=tr.firstElementChild.getBoundingClientRect().width+16;tr.scrollBy({left:d*w,behavior:'smooth'})};
+document.getElementById('prev').onclick=()=>go(-1);
+document.getElementById('next').onclick=()=>go(1);
+tr.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){go(1);e.preventDefault()}if(e.key==='ArrowLeft'){go(-1);e.preventDefault()}});
+}
+</script>
+</body>
+</html>
